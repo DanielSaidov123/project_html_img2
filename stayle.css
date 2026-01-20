@@ -1,0 +1,65 @@
+/* body {
+    background-image: url("https://tr.pinterest.com/emel26karaman/walpaper/");
+} */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+}
+
+nav {
+  /* position: relative; */
+  /* border: 2px solid #333; */
+  text-align: center;
+  position: sticky;
+  top: 0;
+  padding: 2rem;
+  /* margin-left: 30%; */
+  background-color: white;
+}
+
+.d {
+  padding: 2rem;
+}
+
+.serch {
+    position: absolute;
+  border: 1px solid #333;
+  right: 0;
+  /* margin-left: 30%; */
+}
+
+.section1 {
+  /* border: 2px solid #333; */
+  text-align: center;
+  padding: 10rem;
+  color: white;
+  background-color: rgb(144, 144, 194);
+}
+
+.section2 {
+  padding: 2rem;
+  /* border: 1px solid #333; */
+  background-color: rgb(75, 75, 110);
+  color: white;
+  text-align: center;
+}
+
+article {
+  padding: 2rem;
+  display: inline-block;
+  text-align: center;
+  /* border: 1px solid #333; */
+}
+/* .p {
+  padding: 2rem;
+  border: 1px solid #333;
+  display: inline-block;
+  text-align: center;
+} */
+
+
